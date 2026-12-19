@@ -1,0 +1,6 @@
+{
+  "name": "CareerBot",
+  "description": "AI-powered career guidance and 30-day starter planner for college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
